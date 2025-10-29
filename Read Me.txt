@@ -1,0 +1,3 @@
+From Google Colab import Colab_project.
+Once the project is opened, upload in the Files section of the project all the test images, 
+use ctrl + A on Windows to automatically select all the images once inside the folder containing them.
